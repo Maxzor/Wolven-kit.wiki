@@ -11,3 +11,15 @@ https://github.com/Traderain/Wolven-kit/blob/master/W3Edit.Scaleform/CriUsmStrea
 * They can be opened with normal text editors
 * First line: Start of the subtitle (miliseconds)
   * After that each line: (start in ms), (end in ms), text
+
+***
+
+### CSV File
+These are normal excel sheet and can be opened with any text editor or microsoft excel.
+
+***
+
+### XML File
+These are normal xml files and can be opened with any text editor.
+
+***
