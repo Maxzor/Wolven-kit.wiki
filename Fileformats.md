@@ -8,7 +8,6 @@ https://github.com/Traderain/Wolven-kit/blob/master/W3Edit.Scaleform/CriUsmStrea
 ***
 
 ## SUBS File
-Filetype: .subs They can be opened with normal text editors
-Structure:
-First line: Start of the subtitle (miliseconds)
-After that each line: (start in ms), (end in ms), text
+* They can be opened with normal text editors
+* First line: Start of the subtitle (miliseconds)
+  * After that each line: (start in ms), (end in ms), text
