@@ -26,7 +26,7 @@ These are normal xml files and can be opened with any text editor.
 
 ### W3Speech file
 
- 4 bytes for id (String), usually CPSW
+``` 4 bytes for id (String), usually CPSW
           4 bytes for version (Number), usually A2 00 00 00 or A3 00 00 00
           2 bytes for key1 (Number), part of the language key
           variable amount of bytes for wavecr2w pair count
@@ -47,6 +47,6 @@ These are normal xml files and can be opened with any text editor.
             c - 12 bytes for wem (raw data)
             4 bytes for duration in seconds (Float)
             4 bytes of 04 00 00 00
-            d bytes for cr2w (raw data) (b)
+            d bytes for cr2w (raw data) (b)```
 
 ***
