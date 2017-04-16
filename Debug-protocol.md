@@ -5,12 +5,16 @@ The address of this socket is **localhost:37001**. It even has an unfinished htt
 
 <image>
 
-The debug protocol has some various featres some of which is utilized in script studio:
-* Script reloading:
+The debug protocol has some various features some of which is utilized in script studio:
+* Reload
   * This will recompile and reload all scripts. `Request().utf8("scripts").utf8("reload").end()`
-* List installed mods
+* Modlist
   * This returns the list of installed mods. `self.w3net.send(Request().pkglist().end())`
-* Get rooth path of game
+* Rootpath
   * This returns the rooth path of the game. `self.w3net.send(Request().sc_root_path().end())`
 * Execute(command)
  * This will execute "command" as if you would input it into the console. `self.w3net.send(Request().remote(cmd).end())`
+* Opcode(self, funcname, classname=None)
+ * This will return the opcodes for "funcname". `self.w3net.send(Request().opcode(funcname, classname).end())`
+* Varlist(self, section="", name="")
+  * Searches for config variables. `self.w3net.send(Request().varlist(section, name).end())`
