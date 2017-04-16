@@ -7,10 +7,10 @@ The address of this socket is **localhost:37001**. It even has an unfinished htt
 
 The debug protocol has some various featres some of which is utilized in script studio:
 * Script reloading:
-  * This will recompile and reload all scripts. | `Request().utf8("scripts").utf8("reload").end()`
+  * This will recompile and reload all scripts. `Request().utf8("scripts").utf8("reload").end()`
 * List installed mods
-  * This returns the list of installed mods. |  **self.w3net.send(Request().pkglist().end())**
+  * This returns the list of installed mods. `self.w3net.send(Request().pkglist().end())`
 * Get rooth path of game
-  * This returns the rooth path of the game. |  **self.w3net.send(Request().sc_root_path().end())**
+  * This returns the rooth path of the game. `self.w3net.send(Request().sc_root_path().end())`
 * Execute(command)
- * This will execute "command" as if you would input it into the console. | **self.w3net.send(Request().remote(cmd).end()) **
+ * This will execute "command" as if you would input it into the console. `self.w3net.send(Request().remote(cmd).end())`
