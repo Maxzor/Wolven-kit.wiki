@@ -18,5 +18,5 @@ The debug protocol has some various features some of which is utilized in script
   * This will return the opcodes for "funcname". `self.w3net.send(Request().opcode(funcname, classname).end())`
 * Varlist(self, section="", name="")
   * Searches for config variables. `self.w3net.send(Request().varlist(section, name).end())`
-*  UnfilteredLocals(self, value)
+* UnfilteredLocals(self, value)
   * Enables/disables the filtering of the list of locals received from the game `self.w3net.send(Request().sd_unfiltered_locals(value).end())`
