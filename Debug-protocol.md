@@ -3,7 +3,7 @@ This lets you interact with the game with other programs.
 
 The address of this socket is **localhost:37001**. It even has an unfinished https debug page but since it isn't finished it can't really be used for anything:
 
-<image>
+![](http://i.imgur.com/mUZPufZ.png)
 
 The debug protocol has some various features some of which is utilized in script studio:
 * Reload
