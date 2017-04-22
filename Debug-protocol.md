@@ -7,7 +7,7 @@ The address of this socket is **localhost:37001**. It even has an unfinished htt
 
 The debug protocol has some various features some of which is utilized in script studio:
 * Reload
-  * This will recompile and reload all scripts. `Request().utf8("scripts").utf8("reload").end()`
+  * This will recompile and reload all scripts. `self.w3net.send(Request().utf8("scripts").utf8("reload").end())`
 * Modlist
   * This returns the list of installed mods. `self.w3net.send(Request().pkglist().end())`
 * Rootpath
