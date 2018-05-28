@@ -2,7 +2,7 @@
 
 It's a zip file which contains a Icon.* file which is used as the logo/icon in the installer and an Assembly.xml which is where the details of the mod.  
 Everything else is copied to Gameroot/*  
-Example of Assembly.xml:
+## Example of Assembly.xml:
 ```xml
 <package version="BETA 1.0" name="Devils pit">
   <metadata>
@@ -45,9 +45,9 @@ Virus bomb - Bomb containing virus capable of crippling regenerative abilities o
   <content />
 </package>
 ```
-Example file layout:
-Icon.ico
-Assembly.xml
-Mods\modDevilsPitDLC\content\metadata.store
-Mods\modDevilsPitDLC\content\buffers0.bundle
-Mods\modDevilsPitDLC\content\blob0.bundle
+## Example file layout:  
+Icon.ico  
+Assembly.xml    
+Mods\modDevilsPitDLC\content\metadata.store  
+Mods\modDevilsPitDLC\content\buffers0.bundle  
+Mods\modDevilsPitDLC\content\blob0.bundle  
