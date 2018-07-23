@@ -1,7 +1,7 @@
 The game has a debug protocol which can be instantiated by running the game with the "-net" commandline parameter.
 This lets you interact with the game with other programs.
 
-The address of this socket is **localhost:37001**. It even has an unfinished https debug page but since it isn't finished it can't really be used for anything:
+The address of this socket is **http://localhost:37010/**. It even has an unfinished https debug page but since it isn't finished it can't really be used for anything:
 
 ![Debug page](http://i.imgur.com/mUZPufZ.png)
 
