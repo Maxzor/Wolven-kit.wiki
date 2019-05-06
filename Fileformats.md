@@ -95,9 +95,9 @@ These are normal xml files and can be opened with any text editor.
         // List of Entryinfos (52 bytes per entry * entries):
         public Int32 Hash;
         public Int32 PathStringIndex;
-        public long PageOffset;
+        public UInt32 PageOffset;
         public UInt32 ZSize;
-        public long Size;
+        public UInt32 Size;
         public UInt32 BaseAlignment;
         public UInt16 BaseWidth;
         public UInt16 BaseHeight;
@@ -115,7 +115,7 @@ These are normal xml files and can be opened with any text editor.
         public UInt32 EntryCount;
         public UInt32 StringTableSize;
         public UInt32 MipEntryCount;
-        public byte[] IDString;
+        public byte[4] IDString = { (byte)'H', (byte)'C', (byte)'X', (byte)'T' };
         public UInt32 Version= 6;
         
 ```
