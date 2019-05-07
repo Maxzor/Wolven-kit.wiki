@@ -73,7 +73,8 @@ These are normal xml files and can be opened with any text editor.
 ### texture.cache
 
 ```
-        // Compressed Files
+        // COMPRESSED FILES (each file has a header, the compressed bytes and (optionally) mipmaps
+        --------------------------------
         public UInt32 CachedZSizeNoMips; //NOTE not counting appended mipmaps
         public UInt32 CachedSizeNoMips;
         public byte CachedMipsCount; //NOTE count of appended mipmaps
@@ -86,13 +87,16 @@ These are normal xml files and can be opened with any text editor.
         public UInt16 dim2; //Heightor Width
         public byte[length] CompressedMipmapBytes;
 
+        //INFOTABLE
+        --------------------------------
+
         // MipMapsOffsetTable (4 bytes per entry * total mipmaps count):
         public Uint32 MipmapOffset; //NOTE MipMap offset is relative, counted from the beginning of the compressed file's offset
 
-        // Nameslist (variable bytes per entry):
+        // NamesTable (variable bytes per entry):
         public Cr2wString RelativeFilename; //NOTE (string, ended by nullbyte)
 
-        // List of Entryinfos (52 bytes per entry * entries):
+        // EntryinfoTable (52 bytes per entry * entries):
         public Int32 Hash;
         public Int32 PathStringIndex;
         public UInt32 PageOffset;
@@ -109,7 +113,8 @@ These are normal xml files and can be opened with any text editor.
         public Int16 Type;
         public Int16 IsCube;
         
-        // Footer (32 bytes)
+        //FOOTER (const 32 bytes)
+        --------------------------------
         public UInt64 Crc; //NOTE FNV1a64 over the Infotable (MipsOffsetTable, Namestable and EntryInfoTable)
         public UInt32 UsedPages;
         public UInt32 EntryCount;
