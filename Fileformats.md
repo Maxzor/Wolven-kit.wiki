@@ -74,8 +74,8 @@ These are normal xml files and can be opened with any text editor.
 
 ```
         // Compressed Files
-        public UInt32 CompressedSize; //NOTE not counting appended mipmaps
-        public UInt32 UncompressedSize;
+        public UInt32 CachedZSizeNoMips; //NOTE not counting appended mipmaps
+        public UInt32 CachedSizeNoMips;
         public byte CachedMipsCount; //NOTE count of appended mipmaps
         public byte[CompressedSize] CompressedBytes;
 
@@ -110,7 +110,7 @@ These are normal xml files and can be opened with any text editor.
         public Int16 IsCube;
         
         // Footer (32 bytes)
-        public UInt64 Crc;
+        public UInt64 Crc; //NOTE FNV1a64 over the Infotable (MipsOffsetTable, Namestable and EntryInfoTable)
         public UInt32 UsedPages;
         public UInt32 EntryCount;
         public UInt32 StringTableSize;
