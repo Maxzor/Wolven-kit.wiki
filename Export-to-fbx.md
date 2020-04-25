@@ -17,7 +17,7 @@ From that moment you may export your mesh to fbx. Choose Export option from rend
 
 ![Imgur](https://i.imgur.com/xj3jX2s.png)
 
-2. Load rig file, choose load rig form render window context menu. To check if rig was properly loaded from context menu select View/Skeleton.
+2. Load rig file, choose load rig from render window context menu. To check if rig was properly loaded from context menu select View/Skeleton.
 
 ![Imgur](https://i.imgur.com/bFBURKA.png)
 
