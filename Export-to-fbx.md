@@ -37,7 +37,7 @@ Also your context menu will be filled with animations available for playing.
 
 ## IMPORT TO BLENDER
 I don't have any $ tools so I use blender.
-1. To properly import file to bender and probably to any other tool that supports fbx import you need to correctly setup few options on import.
+1. To properly import file to blender and probably to any other tool that supports fbx import you need to correctly setup few options on import.
 2. Scale, for some reasons witcher meshes are rescaled down to very small model, to have it correctly visible choose global scale multiplicator of 100.
 ![Imgur](https://i.imgur.com/V3fQrOS.png)
 
