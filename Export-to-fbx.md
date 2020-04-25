@@ -33,7 +33,7 @@ Also your context menu will be filled with animations available for playing.
 ![Imgur](https://i.imgur.com/q1ciWJr.png)
 
 4. Start playing some animation. This animation will be exported with fbx file.
-5. To export fbx select Export from context menu and choose fbx as file extension. Two files will created.
+5. To export fbx select Export from context menu and choose fbx as file extension. Two files will be created.
 
 ## IMPORT TO BLENDER
 I don't have any $ tools so I use blender.
