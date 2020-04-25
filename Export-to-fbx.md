@@ -23,7 +23,7 @@ From that moment you may export your mesh to fbx. Choose Export option from rend
 
 If you export you model at this moment you will have mesh, materials, textures, bones and bone weights deforming mesh in your export file.
 
-3. Load animations, choose load anims from context menu and select file anim file. Please be sure to load correct file.
+3. Load animations, choose load anims from context menu and select anim file. Please be sure to load correct file.
 After your anim file is loaded you will see in output window a message how many animations were loaded.
 
 ![Imgur](https://i.imgur.com/wPfjrsP.png)
