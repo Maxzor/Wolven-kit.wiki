@@ -28,7 +28,7 @@ After your anim file is loaded you will see in output window a message how many 
 
 ![Imgur](https://i.imgur.com/wPfjrsP.png)
 
-Also you context menu will be filled with animations available for playing.
+Also your context menu will be filled with animations available for playing.
 
 ![Imgur](https://i.imgur.com/q1ciWJr.png)
 
