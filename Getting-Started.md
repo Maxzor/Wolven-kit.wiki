@@ -2,8 +2,15 @@
 
 ## Create a Witcher 3 Mod Project
 
+***
 
-## Do stuff
+### Adding game assets to your mod
+
+### Lexaring an existing mod
+
+### Editing scripts in WolvenKit
+
+### Editing textures in WolvenKit
 
 
-## Lexar some mod
+
