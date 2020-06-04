@@ -1,6 +1,6 @@
 # Getting Started with WolvenKit
 
-## Create a Witcher 3 Mod Project
+## Creating a Witcher 3 Mod Project
 
 ***
 
