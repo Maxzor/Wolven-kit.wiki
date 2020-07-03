@@ -6,9 +6,18 @@ WolvenKit is the Witcher 3 Modding Community's mod editor. This means, it is a u
 
 ## First Launch
 
+WolvenKit will ask you for two things on first launch:
+1. The location of the Witcher 3 Game. It will try to automatically fetch this information based on your steam/gog install. 
+2. The location of the Witcher 3 Modkit: If you don't already have the Modkit installed, you need to download it here: [https://www.nexusmods.com/witcher3/mods/3173](https://www.nexusmods.com/witcher3/mods/3173)
+
+Make sure you have no spaces in the path to the Modkit! WolvenKit will warn you in any case, but is best to install the Modkit in a locatino like e.g. D:\MODDING\Modkit.
 
 
 ## Creating a Witcher 3 Mod Project
+
+In order to use WolvenKit's functions and tools you need to have a **Mod Project**. Creating a new Mod Project either from the link on the **welcome page**, from the **Menu** or from the **Toolbar**. Once you did this, you can use WolvenKit to browse the game's assets or create your own.
+
+
 
 ***
 
