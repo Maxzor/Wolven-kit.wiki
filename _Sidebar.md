@@ -3,6 +3,8 @@
   * [Common problems](https://github.com/Traderain/Wolven-kit/wiki/Known-Issues-and-common-problems)
   * [Project structure](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)
   * [Package format](https://github.com/Traderain/Wolven-kit/wiki/Package-format)
+* WolvenKit Documentation
+  * [Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
 * WolvenKit Tutorials
   * [Export to fbx](https://github.com/Traderain/Wolven-kit/wiki/Export-to-fbx)
 * RedEngine Documentation
