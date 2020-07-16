@@ -7,41 +7,44 @@ WolvenKit is the Witcher 3 Modding Community's mod editor. This means, it is a u
 ## First Launch
 
 WolvenKit will ask you for two things on first launch:
-1. The location of the Witcher 3 Game. It will try to automatically fetch this information based on your steam/gog install. 
+1. The location of the Witcher 3 Game. WolvenKit will try to automatically fetch this information based on your steam/gog install. 
 2. The location of the Witcher 3 Modkit: If you don't already have the Modkit installed, you need to download it here: [https://www.nexusmods.com/witcher3/mods/3173](https://www.nexusmods.com/witcher3/mods/3173)
+3. 1. The location of the uncooked files depot. Wolvenkit will automatically set this path to the r4depot of wcc_lite, but you can chose any directory you want. 
 
-Make sure you have no spaces in the path to the Modkit! WolvenKit will warn you in any case, but is best to install the Modkit in a location like e.g. D:\MODDING\Modkit.
+> Make sure you have no spaces in the path to the Modkit! WolvenKit will warn you in any case, but is best to install the Modkit in a location like e.g. D:\MODDING\Modkit.
 
-The first launch of WolvenKit may take some time (up to around 15minutes) indexing the game's files. Subsequent launches are very fast (around 1 minute).
+There are some more setting found here:
+* Color Theme: Chose from 3 themes: Dark, Light and Blue
+* Uncooked Extension: Specify the image type when uncooking (exporting) textures from the game. Default is tga.
+* Disable Welcome Form: disables the welcome form surprisingly.
+* Move uncooked files to Depot: When uncooking files from the game, the Witcher 3 Modding Tools will often uncook more files than the one specified. You can choose to save these overflow files in the depot for later use.
+
+![Wolvenkit Settings](https://github.com/rfuzzo/Wolven-kit/blob/master/assets/Settings.jpg)
+
+
+> The first launch of WolvenKit may take some time (up to around 15minutes) indexing the game's files. Subsequent launches are very fast (around 1 minute).
 
 
 ## Creating a Witcher 3 Mod Project
+After the paths have been correctly specified, you are greeted with the Welcome Form. 
 
 In order to use WolvenKit's functions and tools you need to have a **Mod Project**. Create a new Mod Project either from the link on the **welcome page**, from the **Menu** or from the **Toolbar**. A WolvenKit mod project consists of a .w3modproj file and many folders, so it is advisable to create a new folder and save your WolvenKit project inside the new folder. Once you have created a new project, you can use WolvenKit to browse the game's assets or create your own.
 
+On the welcome form you find
+* buttons to create and open existing mod projects
+* a shortcut to opening the Settings menu again
+* your recent project files
+* useful links to this wiki and tutorials
 
+![WolvenKit Welcome](https://github.com/rfuzzo/Wolven-kit/blob/master/assets/Welcome_annotated.jpg)
+
+Some control elements of WolvenKit are already visible: 
+* The **Mod Explorer** on the left
+> Full Guide: [The Mod Explorer](https://github.com/Traderain/Wolven-kit/wiki/Mod-Explorer)
+* The **Console** and the **Output** on the bottom
+> Full Guide: [The Console](https://github.com/Traderain/Wolven-kit/wiki/Console)
+> Full Guide: [The Output](https://github.com/Traderain/Wolven-kit/wiki/Output)
 
 ***
 
-## Quick Guide to WolvenKit Functions and Modding Actions
-
-### Adding game assets to your mod
-> Full Guide: [The Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
-
-The Asset Browser opens in a new window and let's you look through the game's assets (Files, Textures, Models, etc). There are four different categories of assets:
-1. Bundled Files: These are all files that are compressed inside a _Bundle_ (e.g. blob0.bundle) in the game's data.
-2. Texture Cache: Contains all textures in raw format (e.g. tga). HINT: You can specify the extension to export in the settings.
-3. Collision Cache: Contains specific files with collision data in raw format (e.g. apb).
-4. Sound Cache: Contains the audio files of the game. 
-
-The asset browser works like a file system: You can navigate through the game's folders like in Windows Explorer. 
-* Double click on a file to add it to the list of files to add (displayed on the right-hand side)
-* Right click on a folder and you have the option to "select all files of folder"
-* To add the selected files to your mod project click either **Add to Mod** or **Add to DLC**.
-
-### Adding files from an existing mod
-
-### Editing scripts in WolvenKit
-
-### Editing textures in WolvenKit
 
