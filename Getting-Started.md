@@ -48,4 +48,4 @@ Some control elements of WolvenKit are already visible:
 ***
 
 ## [Next: Quick Guide to WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit)
-
+## [Next: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/Creating-Witcher-3-Mod-Project)
