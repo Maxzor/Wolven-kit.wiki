@@ -1,5 +1,6 @@
 * [Home](https://github.com/Traderain/Wolven-kit/wiki)
 * [Getting Started](https://github.com/Traderain/Wolven-kit/wiki/Getting-Started)
+  * [Quick Guide to WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit)
   * [Common problems](https://github.com/Traderain/Wolven-kit/wiki/Known-Issues-and-common-problems)
   * [Project structure](https://github.com/Traderain/Wolven-kit/wiki/Project-structure)
   * [Package format](https://github.com/Traderain/Wolven-kit/wiki/Package-format)
