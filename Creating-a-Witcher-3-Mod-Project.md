@@ -1,4 +1,10 @@
 # Creating a Witcher 3 Mod Project
+
+
+***
+### [Previous: Getting Started](https://github.com/Traderain/Wolven-kit/wiki/Getting-Started) ### [Next: Creating a Witcher 3 Mod Project](https://github.com/Traderain/Wolven-kit/wiki/Creating-a-Witcher-3-Mod-Project)
+***
+
 After the paths have been correctly specified, you are greeted with the Welcome Form. 
 
 ![WolvenKit Welcome](https://github.com/rfuzzo/Wolven-kit/blob/master/assets/Welcome_annotated.jpg)
