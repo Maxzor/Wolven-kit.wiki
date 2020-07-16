@@ -47,4 +47,5 @@ Some control elements of WolvenKit are already visible:
 
 ***
 
+## [Next: Quick Guide to WolvenKit](https://github.com/Traderain/Wolven-kit/wiki/Quick-Guide-to-WolvenKit)
 
