@@ -7,9 +7,17 @@
   * [Package format](https://github.com/Traderain/Wolven-kit/wiki/Package-format)
 * WolvenKit Documentation
   * [Asset Browser](https://github.com/Traderain/Wolven-kit/wiki/Asset-Browser)
+  * [Codebase structure](https://github.com/Traderain/Wolven-kit/wiki/Codebase-structure)
 * WolvenKit Tutorials
+  * [Script modding](https://github.com/Traderain/Wolven-kit/wiki/Script-modding)
+  * [Texture modding](https://github.com/Traderain/Wolven-kit/wiki/Texture-modding)
+  * [Sound modding](https://github.com/Traderain/Wolven-kit/wiki/Sound-modding)
+  * [Speech modding](https://github.com/Traderain/Wolven-kit/wiki/Speech-modding)
+  * [String modding](https://github.com/Traderain/Wolven-kit/wiki/String-modding)
+  * [3d modding](https://github.com/Traderain/Wolven-kit/wiki/3d-modding)
   * [Export to fbx](https://github.com/Traderain/Wolven-kit/wiki/Export-to-fbx)
 * RedEngine Documentation
+  * [Game file hierarchy](https://github.com/Traderain/Wolven-kit/wiki/Game-file-hierarchy)
   * [Fileformats](https://github.com/Traderain/Wolven-kit/wiki/Fileformats)
-  * [Debug-protocol](https://github.com/Traderain/Wolven-kit/wiki/Debug-protocol)
+  * [Debug protocol](https://github.com/Traderain/Wolven-kit/wiki/Debug-protocol)
   * [wcc_lite commands](https://github.com/Traderain/Wolven-kit/wiki/wcc_lite-command-reference)
